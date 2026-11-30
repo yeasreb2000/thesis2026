@@ -1,0 +1,25 @@
+{
+  "slide_count": 20,
+  "titles": [
+    "Title",
+    "The study in one minute",
+    "Presentation map",
+    "Why predictive maintenance matters",
+    "The two datasets",
+    "Three partial sensor packages",
+    "What earlier studies told us",
+    "Research gap and our contribution",
+    "Research aim and questions",
+    "How the history-aware policy works",
+    "Experimental design",
+    "What we compared",
+    "How we measured success",
+    "Main result: useful-package coverage",
+    "Detection result at the main threshold",
+    "Recall and false-alarm trade-off",
+    "Results by failure type",
+    "Cost, robustness and verification",
+    "Limitations and future work",
+    "Final answer and questions"
+  ]
+}
