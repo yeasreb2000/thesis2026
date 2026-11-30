@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "source": "outputs/runs/final",
+  "checks_passed": 18,
+  "checks_total": 18,
+  "checks": [
+    {
+      "check": "data audit",
+      "status": "PASS",
+      "detail": "The pairing and mask audit reports PASS."
+    },
+    {
+      "check": "input hash: ai4i2020.csv",
+      "status": "PASS",
+      "detail": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e"
+    },
+    {
+      "check": "input hash: AI4I-PMDI.csv",
+      "status": "PASS",
+      "detail": "bace1346860a1ee879f8b8111a4f48c5ee573e537a8165c2c3db6aa3812a329c"
+    },
+    {
+      "check": "completed run",
+      "status": "PASS",
+      "detail": "orders=['date', 'udi'], fold_limit=None"
+    },
+    {
+      "check": "source hash: run_experiments.py",
+      "status": "PASS",
+      "detail": "e9855fd38e21dd2932d6cb21b51af0d48f209a201e033dbd8b8fd7b043b9e30d"
+    },
+    {
+      "check": "source hash: common.py",
+      "status": "PASS",
+      "detail": "54d809cfabf3448a7266e4b9f7d649f1f78a645c7664028af9abd94b8a6ff59a"
+    },
+    {
+      "check": "grouped partitions",
+      "status": "PASS",
+      "detail": "Every System has one role per fold and appears in outer test exactly once."
+    },
+    {
+      "check": "validation false-alarm budgets",
+      "status": "PASS",
+      "detail": "Checked 4,080 fold/policy/model/budget thresholds with tied scores."
+    },
+    {
+      "check": "prediction controls",
+      "status": "PASS",
+      "detail": "Checked 1,422,720 saved predictions."
+    },
+    {
+      "check": "out-of-fold completeness",
+      "status": "PASS",
+      "detail": "All 144 saved combinations contain 9,880 out-of-fold rows."
+    },
+    {
+      "check": "unique row identity",
+      "status": "PASS",
+      "detail": "No UDI is duplicated inside a saved out-of-fold policy/model combination."
+    },
+    {
+      "check": "policy invariants",
+      "status": "PASS",
+      "detail": "Fixed controls are constant and the labelled oracle covers every designated failure."
+    },
+    {
+      "check": "prediction-to-metric reconciliation",
+      "status": "PASS",
+      "detail": "Recomputed 2,880 saved fold evaluations; discrepancies=0."
+    },
+    {
+      "check": "System-to-fold reconciliation",
+      "status": "PASS",
+      "detail": "Reconciled 990 primary fold/policy/seed groups."
+    },
+    {
+      "check": "primary denominator",
+      "status": "PASS",
+      "detail": "Date order has 9,880 scored rows, 342 all failures and 323 designated failures."
+    },
+    {
+      "check": "timestamp-tie flag",
+      "status": "PASS",
+      "detail": "Flagged 3 outcomes whose preceding inspection has the same timestamp."
+    },
+    {
+      "check": "stochastic replications",
+      "status": "PASS",
+      "detail": "Random, frequency-matched and global-matched policies each use seeds 0\u201329."
+    },
+    {
+      "check": "exact full reproduction",
+      "status": "PASS",
+      "detail": "A fresh run exactly reproduced every artifact, including 1,422,720 prediction rows."
+    }
+  ],
+  "discrepancies": []
+}

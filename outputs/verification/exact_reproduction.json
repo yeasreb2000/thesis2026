@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "comparison": {
+    "splits.csv": {
+      "rows": 600,
+      "exact": true
+    },
+    "thresholds.csv": {
+      "rows": 4080,
+      "exact": true
+    },
+    "fold_metrics.csv": {
+      "rows": 4080,
+      "exact": true
+    },
+    "system_metrics.csv.gz": {
+      "rows": 23760,
+      "exact": true
+    },
+    "per_seed_metrics.csv": {
+      "rows": 816,
+      "exact": true
+    },
+    "policy_summary.csv": {
+      "rows": 120,
+      "exact": true
+    },
+    "primary_predictions.csv.gz": {
+      "rows": 1422720,
+      "exact": true
+    },
+    "manifest.json": {
+      "exact": true
+    }
+  }
+}

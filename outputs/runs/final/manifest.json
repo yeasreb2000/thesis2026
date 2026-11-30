@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "source_files": {
+    "run_experiments.py": "e9855fd38e21dd2932d6cb21b51af0d48f209a201e033dbd8b8fd7b043b9e30d",
+    "common.py": "54d809cfabf3448a7266e4b9f7d649f1f78a645c7664028af9abd94b8a6ff59a"
+  },
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "xgboost": "3.1.2"
+  },
+  "rows": {
+    "splits": 600,
+    "thresholds": 4080,
+    "fold_metrics": 4080,
+    "system_metrics": 23760,
+    "saved_predictions": 1422720
+  },
+  "orders": [
+    "date",
+    "udi"
+  ],
+  "fold_limit": null
+}

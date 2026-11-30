@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "primary_system_bootstrap_draws": 20000,
+  "average_precision_bootstrap_draws": 3000,
+  "systems": 120,
+  "primary_order": "date",
+  "primary_detector": "random_forest",
+  "primary_target_fpr": 0.01,
+  "note": "Average Precision bootstrap intervals cover deterministic policies. Stochastic-policy AP is summarized over 30 prespecified seeds."
+}

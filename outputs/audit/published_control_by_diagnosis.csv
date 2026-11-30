@@ -1,0 +1,7 @@
+Diagnostic,A,B,C
+Heat Dissipation Failure,106,0,0
+No failure,3327,3151,3174
+Overstrain Failure,0,0,98
+Power Failure,0,83,0
+Random Failures,4,8,7
+Tool Wear Failure,0,0,42

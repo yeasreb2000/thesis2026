@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "inputs": {
+    "ai4i2020.csv": {
+      "sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+      "rows": 10000
+    },
+    "AI4I-PMDI.csv": {
+      "sha256": "bace1346860a1ee879f8b8111a4f48c5ee573e537a8165c2c3db6aa3812a329c",
+      "rows": 10000
+    }
+  },
+  "pairing": {
+    "paired_rows": 10000,
+    "unique_udi": 10000,
+    "systems": 120,
+    "product_id_mismatches": 0,
+    "type_mismatches": 0,
+    "observed_sensor_cells": 23437,
+    "missing_sensor_cells": 26563,
+    "observed_value_mismatches": 0,
+    "mask_mismatches": 0
+  },
+  "labels": {
+    "diagnostic_counts": {
+      "Heat Dissipation Failure": 106,
+      "No failure": 9652,
+      "Overstrain Failure": 98,
+      "Power Failure": 83,
+      "Random Failures": 19,
+      "Tool Wear Failure": 42
+    },
+    "all_failures": 348,
+    "deterministic_failures": 329,
+    "random_failures": 19,
+    "ai4i_machine_failure_count": 339,
+    "binary_label_conflicts": 27
+  },
+  "acquisition": {
+    "control_counts": {
+      "A": 3437,
+      "B": 3242,
+      "C": 3321
+    },
+    "mean_observed_sensors": 2.3437,
+    "rows_at_shared_system_timestamp": 6
+  },
+  "ordering": {
+    "date_order_scored_rows": 9880,
+    "date_order_scored_all_failures": 342,
+    "date_order_scored_deterministic_failures": 323,
+    "date_order_scored_random_failures": 19,
+    "udi_order_scored_rows": 9880,
+    "udi_order_scored_all_failures": 345,
+    "udi_order_scored_deterministic_failures": 326,
+    "udi_order_scored_random_failures": 19,
+    "date_order_udi_reversals": 3245,
+    "date_order_wear_reversals": 3245,
+    "date_order_transitions": 9880
+  },
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  }
+}
