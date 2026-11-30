@@ -1,0 +1,52 @@
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{pdflscape}
+\usepackage{threeparttable}
+\usepackage{xurl}
+
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=centering}
+\setlength{\parindent}{0.5in}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+\raggedbottom
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\centering}
+  {\MakeUppercase{Chapter \thechapter}}
+  {0.5em}
+  {\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-20pt}{24pt}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.75em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.75em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+
+\newcommand{\placeholder}[1]{\textbf{[#1]}}
+\newcommand{\HDF}{\textsc{HDF}}
+\newcommand{\PWF}{\textsc{PWF}}
+\newcommand{\OSF}{\textsc{OSF}}
+\newcommand{\TWF}{\textsc{TWF}}
+\newcommand{\AI}{AI4I-PMDI}
+
+\AtBeginDocument{\onehalfspacing}

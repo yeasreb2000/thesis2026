@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "checks_passed": 13,
+  "checks_total": 13,
+  "pdf_pages": 73,
+  "pdf_words": 19416,
+  "unique_citations": 49,
+  "reference_catalogue_records": 50,
+  "checks": [
+    {
+      "check": "PDF page requirement",
+      "status": "PASS",
+      "evidence": "73 pages"
+    },
+    {
+      "check": "A4 page format",
+      "status": "PASS",
+      "evidence": "595.276 x 841.89 pts (A4)"
+    },
+    {
+      "check": "substantive length",
+      "status": "PASS",
+      "evidence": "19,416 extracted words"
+    },
+    {
+      "check": "complete thesis structure",
+      "status": "PASS",
+      "evidence": "all five chapters, references, and appendices present"
+    },
+    {
+      "check": "citation requirement",
+      "status": "PASS",
+      "evidence": "49 unique cited works; unknown keys=[]"
+    },
+    {
+      "check": "reference catalogue",
+      "status": "PASS",
+      "evidence": "50 records; 48 persistent identifiers/links"
+    },
+    {
+      "check": "unique core PDFs",
+      "status": "PASS",
+      "evidence": "5 non-duplicate supplied PDFs retained"
+    },
+    {
+      "check": "thesis figures",
+      "status": "PASS",
+      "evidence": "seven numbered analytical figures present"
+    },
+    {
+      "check": "result-to-table consistency",
+      "status": "PASS",
+      "evidence": "headline percentages match verified CSV outputs"
+    },
+    {
+      "check": "critical limitation retained",
+      "status": "PASS",
+      "evidence": "zero TWF recall is stated in narrative and tables"
+    },
+    {
+      "check": "personal-information placeholders",
+      "status": "PASS",
+      "evidence": "present=['[DEPARTMENT NAME]', '[STUDENT ID]', '[STUDENT NAME]', '[SUPERVISOR NAME]', '[UNIVERSITY NAME]']"
+    },
+    {
+      "check": "draft residue",
+      "status": "PASS",
+      "evidence": "forbidden provisional markers found=[]"
+    },
+    {
+      "check": "editable Word export",
+      "status": "PASS",
+      "evidence": "1,121,864 bytes; 7 embedded PNG figures"
+    }
+  ]
+}

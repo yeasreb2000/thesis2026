@@ -3,3 +3,4 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .DS_Store
+thesis_v1/build/thesis_v1*.tex
