@@ -1,0 +1,30 @@
+{
+  "slide_count": 25,
+  "titles": [
+    "Thesis title and agenda",
+    "Abstract",
+    "Introduction",
+    "Background and motivation",
+    "Problem statement",
+    "Study scope and significance",
+    "Research objectives",
+    "Research questions",
+    "Literature review",
+    "Research gap",
+    "Contribution and novelty",
+    "Proposed methodology",
+    "Dataset description",
+    "Partial sensor packages",
+    "Data preprocessing",
+    "Experimental setup",
+    "Comparison policies and detectors",
+    "Evaluation metrics",
+    "Results: useful-package coverage",
+    "Results: detection trade-off",
+    "Performance evaluation",
+    "Discussion",
+    "Robustness and verification",
+    "Limitations, conclusion and future work",
+    "References and thank you"
+  ]
+}

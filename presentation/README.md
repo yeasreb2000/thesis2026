@@ -29,3 +29,12 @@ From the repository root:
 ```
 
 The deck uses simple English, a 16:9 layout, verified experiment results, two thesis graphs, and a clear beginning-to-end thesis-defense flow.
+
+## Combined 25-slide version
+
+The later combined version follows the requested academic order while retaining the clearest explanatory material from the original presentation. It has exactly 25 slides and no separate proposed-model or framework slide.
+
+- `History_Aware_Next_Control_Combined_Thesis_Presentation_25_Slides.pptx` — editable combined presentation.
+- `History_Aware_Next_Control_Combined_Thesis_Presentation_25_Slides.pdf` — viewing and printing copy.
+- `COMBINED_25_SLIDE_SPEAKER_NOTES.md` — simple notes for every slide.
+- `COMBINED_25_SLIDE_QA.md` — verification results.
